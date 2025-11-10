@@ -83,6 +83,7 @@ impl<'a> Tooltip<'a> {
     canvas
   }
   pub fn get_tooltip_image(&mut self) -> DynamicImage {
-    self.draw_background().into()
+    self.tooltip_image = self.draw_background().into();
+    self.tooltip_image.clone()
   }
 }
